@@ -25,4 +25,23 @@ Expression expression = new Addition(
 		new Value(9)
 	)
 );
-Console.WriteLine($"Answer: {expression.Evaluate()}");
+Console.WriteLine($"(15 + (3 * 9)) = {expression.Evaluate()}");
+
+// ((93 - (15 / 7)) / 3) * (4 + 1)
+Expression expression2 = new Multiplication(
+	new Division(
+		new Subtraction(
+			new Value(93),
+			new Division(
+				new Value(15),
+				new Value(7)
+			)
+		),
+		new Value(3)
+	),
+	new Addition(
+		new Value(4),
+		new Value(1)
+	)
+);
+Console.WriteLine($"((93 - (15 / 7)) / 3) * (4 + 1) = {expression2.Evaluate()}");
