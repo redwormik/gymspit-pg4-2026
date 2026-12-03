@@ -44,6 +44,7 @@
 			subtractButton = new Button();
 			multiplyButton = new Button();
 			divideButton = new Button();
+			clearButton = new Button();
 			resultPanel.SuspendLayout();
 			SuspendLayout();
 			// 
@@ -70,7 +71,7 @@
 			// 
 			// numberButton1
 			// 
-			numberButton1.Location = new Point(97, 210);
+			numberButton1.Location = new Point(93, 120);
 			numberButton1.Name = "numberButton1";
 			numberButton1.Size = new Size(75, 23);
 			numberButton1.TabIndex = 2;
@@ -80,7 +81,7 @@
 			// 
 			// numberButton2
 			// 
-			numberButton2.Location = new Point(178, 210);
+			numberButton2.Location = new Point(174, 120);
 			numberButton2.Name = "numberButton2";
 			numberButton2.Size = new Size(75, 23);
 			numberButton2.TabIndex = 3;
@@ -90,7 +91,7 @@
 			// 
 			// numberButton3
 			// 
-			numberButton3.Location = new Point(251, 207);
+			numberButton3.Location = new Point(255, 120);
 			numberButton3.Name = "numberButton3";
 			numberButton3.Size = new Size(75, 23);
 			numberButton3.TabIndex = 4;
@@ -100,7 +101,7 @@
 			// 
 			// numberButton4
 			// 
-			numberButton4.Location = new Point(97, 161);
+			numberButton4.Location = new Point(93, 91);
 			numberButton4.Name = "numberButton4";
 			numberButton4.Size = new Size(75, 23);
 			numberButton4.TabIndex = 5;
@@ -110,7 +111,7 @@
 			// 
 			// numberButton5
 			// 
-			numberButton5.Location = new Point(204, 161);
+			numberButton5.Location = new Point(174, 91);
 			numberButton5.Name = "numberButton5";
 			numberButton5.Size = new Size(75, 23);
 			numberButton5.TabIndex = 6;
@@ -120,7 +121,7 @@
 			// 
 			// numberButton6
 			// 
-			numberButton6.Location = new Point(260, 178);
+			numberButton6.Location = new Point(255, 91);
 			numberButton6.Name = "numberButton6";
 			numberButton6.Size = new Size(75, 23);
 			numberButton6.TabIndex = 7;
@@ -130,7 +131,7 @@
 			// 
 			// numberButton7
 			// 
-			numberButton7.Location = new Point(89, 89);
+			numberButton7.Location = new Point(93, 62);
 			numberButton7.Name = "numberButton7";
 			numberButton7.Size = new Size(75, 23);
 			numberButton7.TabIndex = 8;
@@ -140,7 +141,7 @@
 			// 
 			// numberButton8
 			// 
-			numberButton8.Location = new Point(178, 89);
+			numberButton8.Location = new Point(174, 62);
 			numberButton8.Name = "numberButton8";
 			numberButton8.Size = new Size(75, 23);
 			numberButton8.TabIndex = 9;
@@ -150,7 +151,7 @@
 			// 
 			// numberButton9
 			// 
-			numberButton9.Location = new Point(259, 105);
+			numberButton9.Location = new Point(255, 62);
 			numberButton9.Name = "numberButton9";
 			numberButton9.Size = new Size(75, 23);
 			numberButton9.TabIndex = 10;
@@ -160,7 +161,7 @@
 			// 
 			// numberButton0
 			// 
-			numberButton0.Location = new Point(97, 236);
+			numberButton0.Location = new Point(174, 149);
 			numberButton0.Name = "numberButton0";
 			numberButton0.Size = new Size(75, 23);
 			numberButton0.TabIndex = 11;
@@ -170,9 +171,10 @@
 			// 
 			// resultButton
 			// 
-			resultButton.Location = new Point(178, 236);
+			resultButton.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+			resultButton.Location = new Point(255, 149);
 			resultButton.Name = "resultButton";
-			resultButton.Size = new Size(117, 23);
+			resultButton.Size = new Size(75, 23);
 			resultButton.TabIndex = 12;
 			resultButton.Text = "=";
 			resultButton.UseVisualStyleBackColor = true;
@@ -180,7 +182,7 @@
 			// 
 			// addButton
 			// 
-			addButton.Location = new Point(8, 105);
+			addButton.Location = new Point(12, 62);
 			addButton.Name = "addButton";
 			addButton.Size = new Size(75, 23);
 			addButton.TabIndex = 13;
@@ -190,7 +192,7 @@
 			// 
 			// subtractButton
 			// 
-			subtractButton.Location = new Point(20, 148);
+			subtractButton.Location = new Point(12, 91);
 			subtractButton.Name = "subtractButton";
 			subtractButton.Size = new Size(75, 23);
 			subtractButton.TabIndex = 14;
@@ -200,7 +202,7 @@
 			// 
 			// multiplyButton
 			// 
-			multiplyButton.Location = new Point(22, 190);
+			multiplyButton.Location = new Point(12, 120);
 			multiplyButton.Name = "multiplyButton";
 			multiplyButton.Size = new Size(75, 23);
 			multiplyButton.TabIndex = 15;
@@ -210,7 +212,7 @@
 			// 
 			// divideButton
 			// 
-			divideButton.Location = new Point(24, 239);
+			divideButton.Location = new Point(12, 149);
 			divideButton.Name = "divideButton";
 			divideButton.Size = new Size(75, 23);
 			divideButton.TabIndex = 16;
@@ -218,11 +220,22 @@
 			divideButton.UseVisualStyleBackColor = true;
 			divideButton.Click += operationButton_Click;
 			// 
+			// clearButton
+			// 
+			clearButton.Location = new Point(93, 149);
+			clearButton.Name = "clearButton";
+			clearButton.Size = new Size(75, 23);
+			clearButton.TabIndex = 17;
+			clearButton.Text = "C";
+			clearButton.UseVisualStyleBackColor = true;
+			clearButton.Click += clearButton_Click;
+			// 
 			// CalculatorForm
 			// 
 			AutoScaleDimensions = new SizeF(7F, 15F);
 			AutoScaleMode = AutoScaleMode.Font;
-			ClientSize = new Size(338, 450);
+			ClientSize = new Size(338, 188);
+			Controls.Add(clearButton);
 			Controls.Add(divideButton);
 			Controls.Add(multiplyButton);
 			Controls.Add(subtractButton);
@@ -265,5 +278,6 @@
 		private Button resultButton;
 		private Panel resultPanel;
 		private TextBox result;
+		private Button clearButton;
 	}
 }
